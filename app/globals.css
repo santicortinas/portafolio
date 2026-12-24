@@ -203,7 +203,7 @@ main > section.estudios { padding-top: 0; }
   .barra .marca span { display: none; }
   .portada h1 { font-size: clamp(3.4rem, 19.5vw, 11rem); }
   .escenario { aspect-ratio: 4 / 4.6; }
-  .escenario img:not([data-alta]) { object-position: var(--foco, 38.5%) top; }
+  .escenario img:not([data-alta]) { object-position: var(--foco, 36%) top; }
   .saque { padding-bottom: 7.5rem; }
   .marcador { left: var(--margen); bottom: 1.5rem; justify-content: space-between; }
 }

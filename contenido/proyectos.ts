@@ -97,10 +97,10 @@ export const proyectos: Proyecto[] = [
       en: "Screenshots use sample data. You need to create an account to try it, and the first load can take about 30 seconds. The app is in Spanish.",
     },
     vistas: [
-      { imagen: jkTablero, nombre: { es: "Tablero", en: "Board" }, alt: { es: "Tablero Kanban con cuatro columnas y tareas con etiquetas, prioridad y responsable", en: "Kanban board with four columns and tasks with labels, priority and assignee" } },
+      { imagen: jkTablero, foco: "39%", nombre: { es: "Tablero", en: "Board" }, alt: { es: "Tablero Kanban con cuatro columnas y tareas con etiquetas, prioridad y responsable", en: "Kanban board with four columns and tasks with labels, priority and assignee" } },
       { imagen: jkTarea, foco: "94%", nombre: { es: "Tarea", en: "Task" }, alt: { es: "Detalle de una tarea con descripción, comentarios y vencimiento", en: "Task detail with description, comments and due date" } },
-      { imagen: jkResumen, nombre: { es: "Resumen", en: "Summary" }, alt: { es: "Resumen del equipo: avance por proyecto, vencimientos y actividad", en: "Team summary: progress by project, due dates and activity" } },
-      { imagen: jkOscuro, nombre: { es: "Modo oscuro", en: "Dark mode" }, alt: { es: "El mismo tablero en modo oscuro", en: "The same board in dark mode" } },
+      { imagen: jkResumen, foco: "39%", nombre: { es: "Resumen", en: "Summary" }, alt: { es: "Resumen del equipo: avance por proyecto, vencimientos y actividad", en: "Team summary: progress by project, due dates and activity" } },
+      { imagen: jkOscuro, foco: "39%", nombre: { es: "Modo oscuro", en: "Dark mode" }, alt: { es: "El mismo tablero en modo oscuro", en: "The same board in dark mode" } },
     ],
     decisiones: [
       {
